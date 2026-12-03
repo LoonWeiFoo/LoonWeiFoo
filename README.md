@@ -6,7 +6,7 @@
 -->
 
 <p align="center">
-  <img src="./assets/banner.svg" alt="Shon — conflict data, political economy, defence and security policy" width="100%">
+  <img src="./assets/banner.svg" alt="Loon Wei Foo — conflict data, political economy, defence and security policy" width="100%">
 </p>
 
 <p align="center">
