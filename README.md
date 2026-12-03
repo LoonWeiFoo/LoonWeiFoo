@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/English_·_Mandarin_·_French_(beginner)-555?style=flat-square" alt="Languages">
 </p>
 
-### Hi, I'm Loon Wei) 👋
+### Hi, I'm Loon Wei 👋
 
 I work where **defence and security policy meets data**. I'm doing an MA in Quantitative Methods in the Social Sciences (Data Science focus) at **Columbia**. Before that I studied PPE with Social Data Science at **UCL**, served as an officer in the Singapore Armed Forces, and interned at Singapore's **Ministry of Defence**, where I researched military drone proliferation across Southeast Asia.
 
