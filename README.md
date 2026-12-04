@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/loon-wei-foo-631308330/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:"><img src="https://img.shields.io/badge/Email-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/New_York_·_London_·_Singapore-14304D?style=flat-square" alt="New York, London, Singapore">
-  <img src="https://img.shields.io/badge/English_·_Mandarin_·_French_(beginner)-555?style=flat-square" alt="Languages">
+  <img src="https://img.shields.io/badge/English_·_Mandarin_·_Indonesian_·_French_(beginner)-555?style=flat-square" alt="Languages">
 </p>
 
 ### Hi, I'm Loon Wei 👋
