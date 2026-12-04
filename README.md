@@ -125,13 +125,13 @@ Paired ESP32-S3 keychains that share mood and presence through one AI pet, built
 
 ## 🏔️ Beyond the screen
 
-Ultra-trail runner (Ultra Trail de Marão, 62.5 km and 4,100 m of climbing), triathlete (BUCS Sprint Triathlon 2025), Budapest Marathon finisher, judoka, and a travel sketchbook that comes on every trip. ✍️ *[Optional: one line on what endurance sport has taught you about long, uncertain projects.]*
+Ultra-trail runner (Ultra Trail de Marão, 62.5 km and 4,100 m of climbing; SMVE 2026, 88.75km and 2,035 m elevation gain), triathlete (BUCS Sprint Triathlon 2025), Budapest Marathon finisher, judoka, and a travel sketchbook that comes on every trip. 
 
 ---
 
 ## 📫 Get in touch
 
-I'm interested in research-analyst roles in defence, security and conflict analysis. ✍️ *[Name the kinds of organisations, e.g. think tanks, government research units, risk consultancies.]* The best way to reach me is [LinkedIn](https://www.linkedin.com/in/loon-wei-foo-631308330/) or [email](mailto:).
+I'm interested in research-analyst roles in defence, security and conflict analysis. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/loon-wei-foo-631308330/) or [email](mailto:).
 
 <details>
 <summary>📊 GitHub activity</summary>
