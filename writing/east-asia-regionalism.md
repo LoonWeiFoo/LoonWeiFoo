@@ -11,7 +11,7 @@
 ![Status](https://img.shields.io/badge/status-in_preparation-E8B04B?style=flat-square)
 ![Field](https://img.shields.io/badge/field-international_political_economy-14304D?style=flat-square)
 
-Co-authored with <!-- TODO: co-author names, in agreed order --> · Target: <!-- TODO: journal, if you want to name it -->
+Co-authored with <!-- TODO: co-author names, in agreed order --> ·Dr Michael Plouffe: <!-- TODO: journal, if you want to name it -->
 
 ---
 
