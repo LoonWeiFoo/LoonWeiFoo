@@ -43,7 +43,7 @@ Today I build tools to collect conflict data, model how voters respond to econom
 |---|---|---|
 | **[ucdp-toolkit](https://github.com/LoonWeiFoo/ucdp-toolkit)** | A Python client for the UCDP API, which had no Python wrapper, plus a conflict-analysis layer built by combining UCDP with other public APIs | `Python` `requests` `pandas` `pytest` |
 | **[malaysia-economic-voting](https://github.com/LoonWeiFoo/malaysia-economic-voting)** | UCL undergraduate dissertation: do Malaysian voters punish incumbents for bad economic times, and do losses count more than gains? WVS and Asian Barometer microdata linked to state-level unemployment | `R` `fixest` `marginaleffects` `clubSandwich` |
-| **[shared-ldr-pet](https://github.com/LoonWeiFoo/shared-ldr-pet)** | A pair of ESP32-S3 keychains for long-distance couples, with a shared AI pet that carries voice messages, an SOS that bypasses the LLM, and a privacy "Space Mode" | `ESP32-S3` `C++` `Firebase` `Gemini API` `BLE` |
+| **[shared-ldr-pet](https://github.com/LoonWeiFoo/LDRSharedPet)** | A pair of ESP32-S3 keychains for long-distance couples, with a shared AI pet that carries voice messages, an SOS that bypasses the LLM, and a privacy "Space Mode" | `ESP32-S3` `C++` `Firebase` `Gemini API` `BLE` |
 | **[East Asian regionalism](./writing/east-asia-regionalism.md)** | Co-authored paper (in preparation) arguing that East Asian cooperation runs through issue-specific networks anchored by outside powers, not region-wide institutions | `Political economy` `IR` |
 
 ---
