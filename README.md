@@ -125,7 +125,7 @@ Paired ESP32-S3 keychains that share mood and presence through one AI pet, built
 
 ## 🏔️ Beyond the screen
 
-Ultra-trail runner (Ultra Trail de Marão, 62.5 km and 4,100 m of climbing; SMVE 2026, 88.75km and 2,035 m elevation gain), triathlete (BUCS Sprint Triathlon 2025), Budapest Marathon finisher, judoka, and a travel sketchbook that comes on every trip. 
+Ultra-trail runner (Ultra Trail de Marão, 62.5 km and 4,100 m of climbing; SMVE 2026, 88.75km and 2,035 m elevation gain), triathlete (BUCS Sprint Triathlon 2025), Budapest Marathon, Athens Marathon finisher, judoka, and a travel sketchbook that comes on every trip. 
 
 ---
 
